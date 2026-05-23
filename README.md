@@ -1,1 +1,3 @@
-# namal-kan-it-2324-p-006
+My Name : Supun Namal Perera
+Course  : HNDIT
+This is my Github lab work.
